@@ -1,0 +1,191 @@
+2026-11-06 14:41:52 - attack_base - INFO - Attack started: Test
+2026-11-06 14:41:52 - attack_base - INFO - Attack completed: Test (duration: 0.10s)
+2026-11-06 14:41:52 - flow_manager - INFO - Flow installed on switch 1: priority=100
+2026-11-06 14:41:52 - flow_manager - INFO - Flow installed on switch 1: priority=40000
+2026-11-06 14:41:52 - threat_detector - WARNING - Connection to suspicious port 31337
+2026-11-06 14:41:52 - threat_detector - WARNING - Connection to suspicious port 31337
+2026-11-06 14:41:52 - test - INFO - Test log message
+2026-11-06 14:43:09 - attack_base - INFO - Attack started: Test
+2026-11-06 14:43:09 - attack_base - INFO - Attack completed: Test (duration: 0.10s)
+2026-11-06 14:43:09 - flow_manager - INFO - Flow installed on switch 1: priority=100
+2026-11-06 14:43:09 - flow_manager - INFO - Flow installed on switch 1: priority=40000
+2026-11-06 14:43:09 - threat_detector - WARNING - Connection to suspicious port 31337
+2026-11-06 14:43:09 - threat_detector - WARNING - Connection to suspicious port 31337
+2026-11-06 14:43:10 - test - INFO - Test log message
+2026-11-06 14:43:46 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-06 14:44:37 - websocket - INFO - Client connected
+2026-11-06 14:44:37 - websocket - INFO - Client connected
+2026-11-06 14:57:09 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-06 14:57:09 - flow_manager - INFO - Flow installed on switch 1: priority=0
+2026-11-06 14:57:09 - sdn_controller - INFO - Switch features configured: 1
+2026-11-06 14:57:09 - flow_manager - INFO - Flow installed on switch 2: priority=0
+2026-11-06 14:57:09 - sdn_controller - INFO - Switch features configured: 2
+2026-11-06 14:57:09 - topology_manager - INFO - Switch added: 1
+2026-11-06 14:57:09 - sdn_controller - INFO - Switch connected: 1
+2026-11-06 14:57:09 - topology_manager - INFO - Switch added: 2
+2026-11-06 14:57:09 - sdn_controller - INFO - Switch connected: 2
+2026-11-06 14:57:09 - topology_manager - INFO - Link added: 1:1 <-> 2:1
+2026-11-06 14:57:42 - topology_manager - INFO - Host added: 00:00:00:00:00:01 (10.0.0.1)
+2026-11-06 14:57:42 - topology_manager - INFO - Host added: 00:00:00:00:00:02 (10.0.0.2)
+2026-11-06 14:57:42 - topology_manager - INFO - Host added: 00:00:00:00:00:03 (10.0.0.3)
+2026-11-06 14:57:42 - topology_manager - INFO - Host added: 00:00:00:00:00:04 (10.0.0.4)
+2026-11-06 15:06:48 - websocket - INFO - Client connected
+2026-11-06 15:06:48 - websocket - INFO - Client connected
+2026-11-06 15:07:00 - websocket - INFO - Client connected
+2026-11-06 15:07:16 - websocket - INFO - Client connected
+2026-11-06 15:07:52 - websocket - INFO - Client disconnected
+2026-11-06 15:07:52 - websocket - INFO - Client disconnected
+2026-11-06 15:07:52 - websocket - INFO - Client connected
+2026-11-06 15:07:52 - websocket - INFO - Client connected
+2026-11-06 15:07:53 - websocket - INFO - Client disconnected
+2026-11-06 15:07:53 - websocket - INFO - Client disconnected
+2026-11-06 15:07:53 - websocket - INFO - Client disconnected
+2026-11-06 15:07:53 - websocket - INFO - Client connected
+2026-11-06 15:07:53 - websocket - INFO - Client disconnected
+2026-11-06 15:07:54 - websocket - INFO - Client disconnected
+2026-11-06 15:07:54 - websocket - INFO - Client connected
+2026-11-06 15:07:55 - websocket - INFO - Client disconnected
+2026-11-06 15:09:27 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-06 15:09:27 - flow_manager - INFO - Flow installed on switch 1: priority=0
+2026-11-06 15:09:27 - sdn_controller - INFO - Switch features configured: 1
+2026-11-06 15:09:27 - flow_manager - INFO - Flow installed on switch 2: priority=0
+2026-11-06 15:09:27 - sdn_controller - INFO - Switch features configured: 2
+2026-11-06 15:09:27 - topology_manager - INFO - Switch added: 1
+2026-11-06 15:09:27 - sdn_controller - INFO - Switch connected: 1
+2026-11-06 15:09:27 - topology_manager - INFO - Switch added: 2
+2026-11-06 15:09:27 - sdn_controller - INFO - Switch connected: 2
+2026-11-06 15:09:27 - topology_manager - INFO - Link added: 1:1 <-> 2:1
+2026-11-06 15:14:22 - topology_manager - INFO - Host added: 00:00:00:00:00:01 (10.0.0.1)
+2026-11-06 15:14:22 - topology_manager - INFO - Host added: 00:00:00:00:00:02 (10.0.0.2)
+2026-11-06 15:14:22 - topology_manager - INFO - Host added: 00:00:00:00:00:03 (10.0.0.3)
+2026-11-06 15:14:22 - topology_manager - INFO - Host added: 00:00:00:00:00:04 (10.0.0.4)
+2026-11-06 15:19:06 - websocket - INFO - Client connected
+2026-11-06 15:19:06 - websocket - INFO - Client connected
+2026-11-06 15:19:12 - websocket - INFO - Client connected
+2026-11-06 15:19:21 - websocket - INFO - Client connected
+2026-11-06 15:24:43 - websocket - INFO - Client disconnected
+2026-11-06 15:24:43 - websocket - INFO - Client disconnected
+2026-11-06 15:24:43 - websocket - INFO - Client disconnected
+2026-11-06 15:24:43 - websocket - INFO - Client disconnected
+2026-11-06 15:26:03 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-06 15:26:03 - flow_manager - INFO - Flow installed on switch 1: priority=0
+2026-11-06 15:26:03 - sdn_controller - INFO - Switch features configured: 1
+2026-11-06 15:26:03 - flow_manager - INFO - Flow installed on switch 2: priority=0
+2026-11-06 15:26:03 - sdn_controller - INFO - Switch features configured: 2
+2026-11-06 15:26:03 - topology_manager - INFO - Switch added: 1
+2026-11-06 15:26:03 - sdn_controller - INFO - Switch connected: 1
+2026-11-06 15:26:03 - topology_manager - INFO - Switch added: 2
+2026-11-06 15:26:03 - sdn_controller - INFO - Switch connected: 2
+2026-11-06 15:26:03 - topology_manager - INFO - Link added: 2:1 <-> 1:1
+2026-11-06 15:26:21 - topology_manager - INFO - Host added: 00:00:00:00:00:01 (10.0.0.1)
+2026-11-06 15:26:21 - topology_manager - INFO - Host added: 00:00:00:00:00:02 (10.0.0.2)
+2026-11-06 15:26:21 - topology_manager - INFO - Host added: 00:00:00:00:00:03 (10.0.0.3)
+2026-11-06 15:26:21 - topology_manager - INFO - Host added: 00:00:00:00:00:04 (10.0.0.4)
+2026-11-06 15:37:56 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-06 15:37:57 - flow_manager - INFO - Flow installed on switch 1: priority=0
+2026-11-06 15:37:57 - sdn_controller - INFO - Switch features configured: 1
+2026-11-06 15:37:57 - flow_manager - INFO - Flow installed on switch 2: priority=0
+2026-11-06 15:37:57 - sdn_controller - INFO - Switch features configured: 2
+2026-11-06 15:37:57 - topology_manager - INFO - Switch added: 1
+2026-11-06 15:37:57 - sdn_controller - INFO - Switch connected: 1
+2026-11-06 15:37:57 - topology_manager - INFO - Switch added: 2
+2026-11-06 15:37:57 - sdn_controller - INFO - Switch connected: 2
+2026-11-06 15:37:57 - topology_manager - INFO - Link added: 2:1 <-> 1:1
+2026-11-06 15:38:07 - topology_manager - INFO - Host added: 00:00:00:00:00:01 (10.0.0.1)
+2026-11-06 15:38:07 - topology_manager - INFO - Host added: 00:00:00:00:00:02 (10.0.0.2)
+2026-11-06 15:38:07 - topology_manager - INFO - Host added: 00:00:00:00:00:03 (10.0.0.3)
+2026-11-06 15:38:07 - topology_manager - INFO - Host added: 00:00:00:00:00:04 (10.0.0.4)
+2026-11-06 15:42:50 - websocket - INFO - Client connected
+2026-11-06 15:42:50 - websocket - INFO - Client connected
+2026-11-06 15:42:55 - websocket - INFO - Client connected
+2026-11-06 15:43:01 - websocket - INFO - Client connected
+2026-11-06 15:45:16 - flow_manager - INFO - Flow installed on switch 1: priority=30000
+2026-11-06 15:45:16 - flow_manager - INFO - Flow installed on switch 2: priority=30000
+2026-11-06 15:45:16 - sdn_controller - WARNING - Suricata alert: HTTP Brute Force
+2026-11-06 15:45:16 - sdn_controller - WARNING - Suricata alert: HTTP Brute Force
+2026-11-06 15:47:16 - websocket - INFO - Client disconnected
+2026-11-06 15:47:17 - websocket - INFO - Client connected
+2026-11-06 15:58:54 - flow_manager - INFO - Flow installed on switch 1: priority=40000
+2026-11-06 15:58:54 - flow_manager - INFO - Flow installed on switch 2: priority=40000
+2026-11-06 15:59:12 - flow_manager - INFO - Flow installed on switch 1: priority=40000
+2026-11-06 15:59:12 - flow_manager - INFO - Flow installed on switch 2: priority=40000
+2026-11-07 10:21:04 - websocket - INFO - Client connected
+2026-11-07 10:21:04 - websocket - INFO - Client connected
+2026-11-07 10:21:10 - websocket - INFO - Client disconnected
+2026-11-07 10:21:10 - websocket - INFO - Client disconnected
+2026-11-07 10:21:10 - websocket - INFO - Client connected
+2026-11-07 10:21:13 - websocket - INFO - Client disconnected
+2026-11-07 10:21:34 - websocket - INFO - Client connected
+2026-11-07 10:21:37 - websocket - INFO - Client disconnected
+2026-11-07 10:21:37 - websocket - INFO - Client connected
+2026-11-07 10:21:42 - websocket - INFO - Client disconnected
+2026-11-07 10:21:42 - websocket - INFO - Client connected
+2026-11-07 10:21:42 - websocket - INFO - Client connected
+2026-11-07 11:25:47 - websocket - INFO - Client connected
+2026-11-07 11:25:47 - websocket - INFO - Client connected
+2026-11-07 11:26:09 - websocket - INFO - Client disconnected
+2026-11-07 11:26:09 - websocket - INFO - Client disconnected
+2026-11-07 11:26:09 - websocket - INFO - Client connected
+2026-11-07 11:26:38 - websocket - INFO - Client disconnected
+2026-11-07 11:26:38 - websocket - INFO - Client connected
+2026-11-07 11:26:42 - websocket - INFO - Client disconnected
+2026-11-07 11:26:42 - websocket - INFO - Client connected
+2026-11-07 11:26:51 - websocket - INFO - Client disconnected
+2026-11-07 11:26:51 - websocket - INFO - Client connected
+2026-11-07 11:27:02 - websocket - INFO - Client disconnected
+2026-11-07 11:27:02 - websocket - INFO - Client connected
+2026-11-07 11:28:45 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-07 11:28:46 - flow_manager - INFO - Flow installed on switch 1: priority=0
+2026-11-07 11:28:46 - sdn_controller - INFO - Switch features configured: 1
+2026-11-07 11:28:46 - flow_manager - INFO - Flow installed on switch 2: priority=0
+2026-11-07 11:28:46 - sdn_controller - INFO - Switch features configured: 2
+2026-11-07 11:28:46 - topology_manager - INFO - Switch added: 1
+2026-11-07 11:28:46 - sdn_controller - INFO - Switch connected: 1
+2026-11-07 11:28:46 - topology_manager - INFO - Switch added: 2
+2026-11-07 11:28:46 - sdn_controller - INFO - Switch connected: 2
+2026-11-07 11:28:46 - topology_manager - INFO - Link added: 1:1 <-> 2:1
+2026-11-07 11:28:51 - websocket - INFO - Client connected
+2026-11-07 11:28:59 - topology_manager - INFO - Host added: 00:00:00:00:00:01 (10.0.0.1)
+2026-11-07 11:28:59 - topology_manager - INFO - Host added: 00:00:00:00:00:02 (10.0.0.2)
+2026-11-07 11:28:59 - topology_manager - INFO - Host added: 00:00:00:00:00:03 (10.0.0.3)
+2026-11-07 11:28:59 - topology_manager - INFO - Host added: 00:00:00:00:00:04 (10.0.0.4)
+2026-11-07 11:32:57 - websocket - INFO - Client connected
+2026-11-07 11:32:57 - websocket - INFO - Client connected
+2026-11-07 11:33:01 - websocket - INFO - Client connected
+2026-11-07 11:33:04 - websocket - INFO - Client connected
+2026-11-07 11:33:40 - flow_manager - INFO - Flow installed on switch 1: priority=30000
+2026-11-07 11:33:40 - flow_manager - INFO - Flow installed on switch 2: priority=30000
+2026-11-07 11:33:41 - sdn_controller - WARNING - Suricata alert: HTTP Brute Force
+2026-11-07 11:33:57 - websocket - INFO - Client disconnected
+2026-11-07 11:33:57 - websocket - INFO - Client connected
+2026-11-07 11:34:38 - flow_manager - INFO - Flow installed on switch 1: priority=40000
+2026-11-07 11:34:38 - flow_manager - INFO - Flow installed on switch 2: priority=40000
+2026-11-07 16:52:14 - sdn_controller - INFO - SDN NIDPS Controller initialized
+2026-11-07 16:52:15 - flow_manager - INFO - Flow installed on switch 1: priority=0
+2026-11-07 16:52:15 - sdn_controller - INFO - Switch features configured: 1
+2026-11-07 16:52:15 - topology_manager - INFO - Switch added: 1
+2026-11-07 16:52:15 - sdn_controller - INFO - Switch connected: 1
+2026-11-07 16:52:15 - flow_manager - INFO - Flow installed on switch 2: priority=0
+2026-11-07 16:52:15 - sdn_controller - INFO - Switch features configured: 2
+2026-11-07 16:52:15 - topology_manager - INFO - Switch added: 2
+2026-11-07 16:52:15 - sdn_controller - INFO - Switch connected: 2
+2026-11-07 16:52:15 - topology_manager - INFO - Link added: 2:1 <-> 1:1
+2026-11-07 16:52:36 - topology_manager - INFO - Host added: 00:00:00:00:00:01 (10.0.0.1)
+2026-11-07 16:52:36 - topology_manager - INFO - Host added: 00:00:00:00:00:02 (10.0.0.2)
+2026-11-07 16:52:36 - topology_manager - INFO - Host added: 00:00:00:00:00:03 (10.0.0.3)
+2026-11-07 16:52:36 - topology_manager - INFO - Host added: 00:00:00:00:00:04 (10.0.0.4)
+2026-11-07 16:55:16 - websocket - INFO - Client connected
+2026-11-07 16:55:16 - websocket - INFO - Client connected
+2026-11-07 16:55:26 - websocket - INFO - Client connected
+2026-11-07 16:55:41 - websocket - INFO - Client connected
+2026-11-07 16:56:16 - flow_manager - INFO - Flow installed on switch 1: priority=30000
+2026-11-07 16:56:16 - flow_manager - INFO - Flow installed on switch 2: priority=30000
+2026-11-07 16:56:16 - sdn_controller - WARNING - Suricata alert: HTTP Brute Force
+2026-11-07 16:56:52 - flow_manager - INFO - Flow installed on switch 1: priority=40000
+2026-11-07 16:56:52 - flow_manager - INFO - Flow installed on switch 2: priority=40000
+2026-11-07 16:57:05 - websocket - INFO - Client disconnected
+2026-11-07 16:57:05 - websocket - INFO - Client connected
+2026-11-07 16:59:15 - websocket - INFO - Client disconnected
+2026-11-07 16:59:15 - websocket - INFO - Client disconnected
+2026-11-07 16:59:16 - websocket - INFO - Client disconnected
+2026-11-07 16:59:16 - websocket - INFO - Client disconnected
